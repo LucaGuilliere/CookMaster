@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="horizontal" android:padding="12dp"
+    android:background="@android:color/white"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp">
+
+    <LinearLayout android:orientation="vertical"
+        android:layout_width="0dp" android:layout_height="wrap_content"
+        android:layout_weight="1">
+        <TextView android:id="@+id/tvTitle"
+            android:textStyle="bold" android:textSize="16sp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+        <TextView android:id="@+id/tvPrice"
+            android:textColor="#555"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+
+    <LinearLayout android:orientation="horizontal"
+        android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ImageButton android:id="@+id/btnMinus"
+            android:contentDescription="moins"
+            android:src="@android:drawable/ic_media_previous"
+            android:background="@android:color/transparent"
+            android:layout_width="40dp" android:layout_height="40dp"/>
+        <TextView android:id="@+id/tvQty"
+            android:textStyle="bold" android:gravity="center"
+            android:layout_width="40dp" android:layout_height="40dp"/>
+        <ImageButton android:id="@+id/btnPlus"
+            android:contentDescription="plus"
+            android:src="@android:drawable/ic_media_next"
+            android:background="@android:color/transparent"
+            android:layout_width="40dp" android:layout_height="40dp"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#FF6F61</color>
+    <color name="colorPrimaryDark">#D3544A</color>
+    <color name="colorAccent">#FFA177</color>
+
+    <color name="brand_primary">#0E7C7B</color>
+    <color name="brand_primary_container">#D0EFEE</color>
+    <color name="brand_on_primary">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_surface">#1B1B1B</color>
+
+    <!-- Toolbar -->
+    <color name="toolbar_bg">@color/brand_primary</color>
+    <color name="toolbar_title">@color/brand_on_primary</color>
+    <color name="toolbar_subtitle">#E6FFFFFF</color>
+    <color name="toolbar_icon_tint">@color/brand_on_primary</color>
+</resources>

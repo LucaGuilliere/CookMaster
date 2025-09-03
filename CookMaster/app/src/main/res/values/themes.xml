@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CookMaster" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.CookMaster" parent="Base.Theme.CookMaster" />
+
+    <style name="Widget.CookMaster.Toolbar" parent="Widget.Material3.Toolbar">
+        <item name="android:background">@color/toolbar_bg</item>
+        <item name="titleTextColor">@color/toolbar_title</item>
+        <item name="subtitleTextColor">@color/toolbar_subtitle</item>
+        <item name="navigationIconTint">@color/toolbar_icon_tint</item>
+        <item name="actionMenuTextColor">@color/toolbar_title</item>
+        <item name="elevation">4dp</item>
+    </style>
+
+</resources>
